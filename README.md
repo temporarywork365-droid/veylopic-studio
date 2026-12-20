@@ -1,5 +1,7 @@
 # Veylopic Studio
 
+[Project website](https://temporarywork365-droid.github.io/veylopic-studio/) · [Download v0.3.0](https://github.com/temporarywork365-droid/veylopic-studio/releases/download/v0.3.0/Veylopic-Studio.zip) · [Release notes](https://github.com/temporarywork365-droid/veylopic-studio/releases) · [Build checks](https://github.com/temporarywork365-droid/veylopic-studio/actions/workflows/check.yml)
+
 **Free, MIT-licensed software. You host it. You choose your AI provider.**
 
 Veylopic Studio provides the agent builder, workflow editor, monitoring tools and provider connectors. There is no hosted Studio account, shared inference server, bundled API key or included AI credit. You can use a computer you already own. No paid server is required for local use.
@@ -15,7 +17,7 @@ Veylopic Studio provides the agent builder, workflow editor, monitoring tools an
 
 The browser talks to the Studio backend at its own origin. Fonts are served locally. Each new installation starts without provider credentials. Your server contacts the models, tools and external services you choose. Review each endpoint before sending it data.
 
-[Download the source ZIP](https://github.com/temporarywork365-droid/veylopic-studio/archive/refs/heads/main.zip) · [Phone and desktop installation](#install-on-mobile-or-desktop) · [Security](SECURITY.md)
+[Download development source (main)](https://github.com/temporarywork365-droid/veylopic-studio/archive/refs/heads/main.zip) · [Phone and desktop installation](#install-on-mobile-or-desktop) · [Security](SECURITY.md)
 
 ![Dashboard showing agent runs, elapsed time, tool calls and token usage with a local test model](docs/desktop.png)
 
