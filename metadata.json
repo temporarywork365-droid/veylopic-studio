@@ -1,0 +1,6 @@
+{
+  "name": "Veylopic Studio",
+  "description": "Open-source, provider-independent platform to create, configure, connect, test, execute, and monitor AI agents and visual workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

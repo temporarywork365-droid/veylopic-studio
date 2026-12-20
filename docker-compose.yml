@@ -1,0 +1,17 @@
+services:
+  veylopic:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      NODE_ENV: production
+      OPENAGENT_AUTH_MODE: protected
+      OPENAGENT_HOST: 0.0.0.0
+      OPENAGENT_ADMIN_PASSCODE: ${OPENAGENT_ADMIN_PASSCODE:?Set a passcode in .env}
+      OPENAGENT_ENCRYPTION_KEY: ${OPENAGENT_ENCRYPTION_KEY:?Set an encryption key in .env}
+      OPENAGENT_DATA_DIR: /app/data
+    volumes:
+      - openagent_data:/app/data
+volumes:
+  openagent_data:
